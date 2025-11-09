@@ -919,6 +919,7 @@ When flags detected in user input:
 
 ### Discovery & Documentation
 - **--discover**: Research existing solutions first
+- **--full-search**: Comprehensive web research using multiple search engines
 - **--explain**: Progressive disclosure from overview to details
 - **--save**: Create handoff documents for continuity
 - **--load**: Restore context from handoff documents

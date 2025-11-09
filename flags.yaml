@@ -196,6 +196,44 @@ directives:
       ☐ Production usage confirmed
       </verify>
 
+  "--full-search":
+    brief: "Comprehensive web research using multiple search engines"
+    directive: |
+      <task>
+      Conduct thorough web research using multiple search sources for current, verified information.
+      </task>
+
+      <approach>
+      Multi-Source Strategy:
+      1. Parallel Search - Query Perplexity, Tavily, and WebSearch simultaneously
+      2. Cross-Verification - Compare results across sources
+      3. Recency Priority - Favor recent information (last 6 months)
+      4. Source Quality - Evaluate credibility and authority
+      5. Synthesis - Combine insights into coherent findings
+      </approach>
+
+      <tools>
+      • mcp__perplexity-ask__perplexity_ask - AI-powered search with citations
+      • mcp__tavily-remote__tavily_search - Advanced web search API
+      • WebSearch - Built-in web search capability
+      </tools>
+
+      <example>
+      Query: "Latest TypeScript 5.x features"
+      → Perplexity: Official docs + community discussions
+      → Tavily: Blog posts + GitHub releases
+      → WebSearch: News + tutorials
+      Result: Synthesized report with dates, sources, verified features
+      </example>
+
+      <verify>
+      ☐ Searched minimum 2 different sources
+      ☐ Information cross-verified between sources
+      ☐ Publication dates identified
+      ☐ Sources properly cited
+      ☐ Contradictions resolved or noted
+      </verify>
+
   "--explain":
     brief: "Explain progressively from overview to details"
     directive: |
@@ -560,7 +598,7 @@ hook_messages:
 
   standard_execution:
     # All other known flags
-    flags: ["--analyze", "--performance", "--refactor", "--strict", "--lean", "--discover", "--explain", "--save", "--parallel", "--todo", "--seq", "--concise", "--git", "--readonly", "--load", "--collab"]
+    flags: ["--analyze", "--performance", "--refactor", "--strict", "--lean", "--discover", "--full-search", "--explain", "--save", "--parallel", "--todo", "--seq", "--concise", "--git", "--readonly", "--load", "--collab"]
     message: "Execute get_directives({flag_list}) for systematic implementation."
 
   reset_with_others:
